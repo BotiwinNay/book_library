@@ -1,0 +1,57 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: #222;
+  background: #f6f7f9;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+a {
+  color: #0645ad;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.book-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.book-card {
+  padding: 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.book-card h2 {
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+}
+
+.book-card p {
+  margin: 4px 0;
+}
+
+.book-card a {
+  display: inline-block;
+  margin-top: 8px;
+}
+
+.book-detail {
+  padding: 12px 16px;
+  border-left: 4px solid #0645ad;
+  background: #fff;
+  font-weight: bold;
+}
